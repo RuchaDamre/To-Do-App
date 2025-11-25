@@ -1,124 +1,24 @@
-body {
-    background-color: aliceblue;
+@import "tailwindcss";
+
+:root {
+    --yelow: rgb(235, 194, 46);
+    --sec-background: rgb(20, 16, 53);
+    --msg: rgb(111, 199, 186);
+    --data: rgb(39, 51, 39);
+    --delete: brown;
+    --body: aliceblue;
 }
 
-form {
-    display: flex;
-    flex-direction: column;
-}
-
-h2 {
-    text-align: center;
-    color: rgb(235, 194, 46);
-    font-weight: bold;
-    margin: 0;
-}
-
-section {
-    width: 400px;
-    margin: 50px auto;
-    background-color: rgb(20, 16, 53);
-    border-radius: 5px;
-    padding: 30px;
-}
-
-label {
-    color: white;
-    font-size: 12px;
-    margin-bottom: 3px;
-}
-
-input {
-    background-color: grey;
-    padding: 5px;
-    border-radius: 5px;
-    margin-bottom: 15px;
-}
-
-.addTask {
-    padding: 8px;
-    border-radius: 5px;
-    background-color: rgb(235, 194, 46);
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.msg {
-    color: rgb(111, 199, 186);
-    border: 1px solid rgb(111, 199, 186);
-    padding: 10px;
-    border-radius: 5px;
-    text-align: center;
-    margin-top: 25px;
-}
-
-.task-container {
-    color: white;
-    display: flex;
-    flex-wrap: wrap;
-}
-
-.task-data {
-    background-color: rgb(39, 51, 39);
-    margin: 10px;
-    padding: 8px;
-    border-radius: 5px;
-    display: flex;
-    align-items: flex-start;
-}
-
-.delete {
-    color: brown;
-    cursor: pointer;
-    margin-left: 10px;
-    background-color: rgb(39, 51, 39);
-    padding: 0;
-    border: none;
-    margin-top: 5px;
-}
-
-.heading {
-    font-size: 20px;
-    font-weight: bold;
-    margin-top: 0;
-}
-
-.warning {
-    color: rgb(235, 194, 46);
-    border: 1px solid rgb(235, 194, 46);
-    padding: 5px;
-    border-radius: 5px;
-    text-align: center;
-    margin-top: 25px;
-}
-
-.warning-text {
-    font-size: 11px;
-}
-
-@media screen and (max-width:768px) {
-    section {
-        width: 300px;
-        padding: 20px;
+@layer base {
+    label {
+        @apply text-white text-xs mb-1.5 md:text-sm;
     }
 
-    h2 {
-        margin-bottom: 20px;
+    input {
+        @apply bg-gray-400 p-0.5 rounded-sm mb-5;
     }
 
-    .msg {
-        font-size: 14px;
-    }
-
-    .heading {
-        font-size: 18px;
-    }
-
-    .warning-text {
-        font-size: 10px;
-    }
-
-    .warning-heading {
-        margin: 8px;
+    body {
+        @apply bg-(--body);
     }
 }
